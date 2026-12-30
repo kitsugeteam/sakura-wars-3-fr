@@ -44,6 +44,9 @@ Les voix restent en japonais. Les chansons ne sont pas sous-titrées et une part
 
 Traduit de zéro, directement du japonais. Projet indépendant des patchs anglais : aucun texte n'en est repris.
 
+Traduction réalisée avec l'aide de l'IA, sous direction humaine.<br>
+*AI-assisted translation, human-directed.*
+
 ## Installation
 
 Il faudra votre propre copie japonaise du jeu (trois disques). Le mode d'emploi arrivera avec l'installateur.
