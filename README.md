@@ -128,8 +128,8 @@ Nos règles :
 Traduction réalisée avec l'aide de l'IA, sous la direction humaine d'un japonophone.<br>
 *AI-assisted translation, human-directed by a Japanese speaker.*
 
-Outils d'IA : Claude (Anthropic), avec ChatGPT et Codex (OpenAI) comme consultants.<br>
-*AI tools: Claude (Anthropic), with ChatGPT and Codex (OpenAI) as consultants.*
+Outils d'IA : Claude (Anthropic), avec ChatGPT et Codex (OpenAI) comme consultants. Lettrage du logo français : Gemini (Google).<br>
+*AI tools: Claude (Anthropic), with ChatGPT and Codex (OpenAI) as consultants. French logo lettering: Gemini (Google).*
 
 ## L'installateur
 
