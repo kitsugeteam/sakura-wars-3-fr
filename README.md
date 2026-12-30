@@ -23,7 +23,7 @@
 
 Paris, années 1920. Ichiro Ogami, jeune officier de la marine japonaise, débarque dans la capitale. Il va y diriger la **Brigade de Paris**, cachée derrière un cabaret : Les Chattes Noires.
 
-Le jour, on se promène, on discute et on choisit ses réponses avant la fin du temps. Au combat, on commande l'équipe au tour par tour, aux commandes d'armures à vapeur, les Kobu. Les liens noués en chemin comptent autant que la tactique.
+Le jour, on se promène, on discute et on choisit ses réponses avant la fin du temps. Au combat, on dirige l'équipe au tour par tour, à bord d'armures à vapeur : les Kobu. Les liens noués en chemin comptent autant que la tactique.
 
 Le jeu n'est jamais sorti en français. C'est ce que nous avons voulu réparer.
 
@@ -113,7 +113,7 @@ Nos règles :
 |---|---|
 | **Dialogues** | ✅ Les trois disques, du début à la fin |
 | **Combats** | ✅ Menus, fiches, ordres et répliques |
-| **Menus et mini-jeux** | ✅ |
+| **Menus et mini-jeux** | ✅ Traduits |
 | **Cinématiques** | ✅ Sous-titrées |
 | **Écrans titres, titres d'épisodes, VMU** | ✅ Redessinés |
 | **Voix** | En japonais, comme à l'origine |
