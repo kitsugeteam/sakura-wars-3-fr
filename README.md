@@ -8,6 +8,10 @@
   Traduction française de <i>Sakura Wars 3 ~ Paris brûle-t-il ? ~</i> (Dreamcast, 2001), par la <a href="https://github.com/kitsugeteam"><b>Kitsuge Team</b></a>.
 </p>
 
+<p align="center">
+  <a href="https://github.com/kitsugeteam">Kitsuge Team</a> · <a href="https://www.youtube.com/@KitsugeTeam">YouTube</a> · <a href="https://x.com/KitsugeTeam">Twitter / X</a>
+</p>
+
 > **L'installateur est en préparation.** Il n'y a encore rien à télécharger.
 
 ## Avant / après
