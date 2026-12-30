@@ -44,8 +44,8 @@ Les voix restent en japonais. Les chansons ne sont pas sous-titrées et une part
 
 Traduit de zéro, directement du japonais. Projet indépendant des patchs anglais : aucun texte n'en est repris.
 
-Traduction réalisée avec l'aide de l'IA, sous direction humaine.<br>
-*AI-assisted translation, human-directed.*
+Traduction réalisée avec l'aide de l'IA, sous la direction humaine d'un japonophone.<br>
+*AI-assisted translation, human-directed by a Japanese speaker.*
 
 ## Installation
 
