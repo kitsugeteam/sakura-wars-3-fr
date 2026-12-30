@@ -58,9 +58,9 @@ Traduction réalisée avec l'aide de l'IA, sous la direction humaine d'un japono
 **Ce qui a servi à vérifier, une fois la traduction faite**
 
 - Les [scripts anglais de Kayama](https://gamefaqs.gamespot.com/dreamcast/577288-sakura-taisen-3/faqs) (GameFAQs, 2000-2001), avec leurs transcriptions du japonais de certaines cinématiques.
-- Une [compilation des cinématiques sous-titrée en anglais](https://www.youtube.com/watch?v=9cRiDBCvOxo) (YouTube, Arcas: The Man Of Style).
+- La vidéo [« Sakura Wars 3: Is Paris Burning? - All Cutscenes | 4K | Remastered | Eng Sub »](https://www.youtube.com/watch?v=9cRiDBCvOxo), sous-titrée en anglais et publiée sur YouTube par [Arcas: The Man Of Style](https://www.youtube.com/@ArcasMan).
 
-Ils nous ont aidés à repérer des erreurs, corrigées ensuite d'après le japonais. Exception : quelques sous-titres de cinématiques, difficiles à entendre, ont été corrigés grâce à l'anglais.
+Les dialogues sont traduits directement du japonais, à partir des disques. Ces deux sources ont ensuite servi à contrôler le sens ; quelques sous-titres de cinématiques ont été corrigés grâce à elles.
 
 **Documentation technique**
 
@@ -72,7 +72,7 @@ Merci à eux pour leur travail.
 <summary><i>Sources in English</i></summary>
 
 - **What we translate:** the game's Japanese text, extracted from its three discs, and the Japanese audio of the cutscenes, transcribed from the same discs.
-- **Used for checking, once the translation was done:** [Kayama's English scripts](https://gamefaqs.gamespot.com/dreamcast/577288-sakura-taisen-3/faqs) (GameFAQs, 2000-2001), including their transcriptions of some cutscenes, and an [English-subtitled cutscene compilation](https://www.youtube.com/watch?v=9cRiDBCvOxo) (YouTube, Arcas: The Man Of Style). They helped us find mistakes, which were then fixed from the Japanese. Exception: a few hard-to-hear cutscene subtitles were corrected with the help of the English.
+- **Used for checking, once the translation was done:** [Kayama's English scripts](https://gamefaqs.gamespot.com/dreamcast/577288-sakura-taisen-3/faqs) (GameFAQs, 2000-2001), including their transcriptions of some cutscenes, and the English-subtitled video ["Sakura Wars 3: Is Paris Burning? - All Cutscenes | 4K | Remastered | Eng Sub"](https://www.youtube.com/watch?v=9cRiDBCvOxo), published on YouTube by [Arcas: The Man Of Style](https://www.youtube.com/@ArcasMan). The dialogue is translated directly from the Japanese, from the discs. These two sources were then used to check the meaning; a few cutscene subtitles were corrected thanks to them.
 - **Technical documentation:** [TheOpponent's notes](https://github.com/TheOpponent/st3-translation-notes/wiki) (Taisho Romanization, English project), for video encoding and game formats.
 
 Thanks to them for their work.
