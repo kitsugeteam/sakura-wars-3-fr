@@ -144,14 +144,14 @@ Il fabrique une copie française à partir de **vos propres disques japonais**, 
 
 | | |
 |:---:|:---:|
-| <img src="images/inst_accueil.jpg" alt="Accueil de l'installateur" width="400"><br>*1. Choisissez vos disques.* | <img src="images/inst_disques.jpg" alt="Les trois disques reconnus" width="400"><br>*2. Les trois sont reconnus : installez.* |
+| <img src="images/inst_accueil.jpg" alt="Accueil de l'installateur" width="400"><br>*1. Choisissez le dossier de vos disques.* | <img src="images/inst_disques.jpg" alt="Les trois disques reconnus" width="400"><br>*2. Les trois sont reconnus : installez.* |
 | <img src="images/inst_maj.jpg" alt="Une nouvelle version est disponible" width="400"><br>*3. Plus tard, il propose les nouvelles versions.* | <img src="images/inst_attention.jpg" alt="Avertissement avant une mise à jour" width="400"><br>*4. Il prévient avant toute mise à jour.* |
 
-1. Lancez l'installateur et choisissez vos disques japonais. Ils ne sont jamais modifiés.
+1. Lancez l'installateur et choisissez le dossier de vos disques japonais (sous-dossiers compris). Ils ne sont jamais modifiés.
 2. Cliquez sur **Installer** : la copie française est fabriquée à côté.
 3. Ouvrez le `.gdi` du dossier **Disque 1** avec votre émulateur.
 
-Relancez l'installateur de temps en temps : il propose les nouvelles versions.
+Relancez l'installateur de temps en temps : il propose les nouvelles versions. Gardez vos disques japonais : la mise à jour repart d'eux.
 
 > **Avant une mise à jour, sauvegardez dans le jeu (VMU).** Les save states d'une ancienne version ne fonctionnent plus après.
 
