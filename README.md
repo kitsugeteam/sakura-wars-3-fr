@@ -42,11 +42,42 @@ Les voix restent en japonais. Les chansons ne sont pas sous-titrées et une part
 
 ## Le projet
 
-**Tous les textes sont traduits depuis le japonais d'origine, jamais depuis une autre traduction.** Projet indépendant des patchs anglais : aucun texte n'en est repris.<br>
-*Every text is translated from the original Japanese, never from another translation. Independent from the English patches: no text is taken from them.*
+**Le jeu est traduit directement du japonais d'origine. Nous ne partons pas des traductions d'autres équipes.** Projet indépendant des patchs anglais : aucun texte n'en est repris.<br>
+*Translated directly from the original Japanese, not from other teams' translations. Independent from the English patches: no text is taken from them.*
 
 Traduction réalisée avec l'aide de l'IA, sous la direction humaine d'un japonophone.<br>
 *AI-assisted translation, human-directed by a Japanese speaker.*
+
+## Sources
+
+**Ce que nous traduisons**
+
+- Les textes japonais du jeu, extraits de ses trois disques.
+- Le son japonais des cinématiques, transcrit à partir des mêmes disques.
+
+**Ce qui a servi à vérifier, une fois la traduction faite**
+
+- Les [scripts anglais de Kayama](https://gamefaqs.gamespot.com/dreamcast/577288-sakura-taisen-3/faqs) (GameFAQs, 2000-2001), avec leurs transcriptions du japonais de certaines cinématiques.
+- Une [compilation des cinématiques sous-titrée en anglais](https://www.youtube.com/watch?v=9cRiDBCvOxo) (YouTube, Arcas: The Man Of Style).
+
+Ils nous ont aidés à repérer des erreurs, corrigées ensuite d'après le japonais. Exception : quelques sous-titres de cinématiques, difficiles à entendre, ont été corrigés grâce à l'anglais.
+
+**Documentation technique**
+
+- Les [notes de TheOpponent](https://github.com/TheOpponent/st3-translation-notes/wiki) (projet anglais Taisho Romanization), pour l'encodage des vidéos et les formats du jeu.
+
+Merci à eux pour leur travail.
+
+<details>
+<summary><i>Sources in English</i></summary>
+
+- **What we translate:** the game's Japanese text, extracted from its three discs, and the Japanese audio of the cutscenes, transcribed from the same discs.
+- **Used for checking, once the translation was done:** [Kayama's English scripts](https://gamefaqs.gamespot.com/dreamcast/577288-sakura-taisen-3/faqs) (GameFAQs, 2000-2001), including their transcriptions of some cutscenes, and an [English-subtitled cutscene compilation](https://www.youtube.com/watch?v=9cRiDBCvOxo) (YouTube, Arcas: The Man Of Style). They helped us find mistakes, which were then fixed from the Japanese. Exception: a few hard-to-hear cutscene subtitles were corrected with the help of the English.
+- **Technical documentation:** [TheOpponent's notes](https://github.com/TheOpponent/st3-translation-notes/wiki) (Taisho Romanization, English project), for video encoding and game formats.
+
+Thanks to them for their work.
+
+</details>
 
 ## Installation
 
