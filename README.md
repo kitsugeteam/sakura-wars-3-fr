@@ -1,18 +1,31 @@
 <p align="center">
-  <img src="images/titre_apres.jpg" alt="Sakura Wars 3 ~ Paris brûle-t-il ? ~, écran titre en français" width="560">
+  <img src="images/banniere.jpg" alt="Sakura Wars 3 ~ Paris brûle-t-il ? ~ : tout le jeu en français" width="860">
 </p>
 
 <h1 align="center">Sakura Wars 3 en français</h1>
 
 <p align="center">
-  Traduction française de <i>Sakura Wars 3 ~ Paris brûle-t-il ? ~</i> (Dreamcast, 2001), par la <a href="https://github.com/kitsugeteam"><b>Kitsuge Team</b></a>.
+  Traduction française complète de <i>Sakura Wars 3 ~ Paris brûle-t-il ? ~</i> (Dreamcast, 2001), par la <a href="https://github.com/kitsugeteam"><b>Kitsuge Team</b></a>.
 </p>
 
 <p align="center">
+  <b>3 disques</b> · <b>environ 32 000 textes</b> · <b>cinématiques sous-titrées</b> · <b>traduit du japonais</b>
+</p>
+
+<p align="center">
+  <a href="#avant--après">Avant / après</a> · <a href="#visite-guidée">Visite guidée</a> · <a href="#du-japonais-au-français">Exemples</a> · <a href="#linstallateur">Installateur</a> · <a href="#compatibilité">Compatibilité</a> · <a href="#sources">Sources</a><br>
   <a href="https://github.com/kitsugeteam">Kitsuge Team</a> · <a href="https://www.youtube.com/@KitsugeTeam">YouTube</a> · <a href="https://x.com/KitsugeTeam">Twitter / X</a>
 </p>
 
-> **L'installateur est en préparation.** Il n'y a encore rien à télécharger.
+> **L'installateur arrive bientôt.** Il n'y a encore rien à télécharger.
+
+## Le jeu
+
+Paris, années 1920. Ichiro Ogami, jeune officier de la marine japonaise, débarque dans la capitale. Il va y diriger la **Brigade de Paris**, cachée derrière un cabaret : Les Chattes Noires.
+
+Le jour, on se promène, on discute et on choisit ses réponses avant la fin du temps. Au combat, on commande l'équipe au tour par tour, aux commandes d'armures à vapeur, les Kobu. Les liens noués en chemin comptent autant que la tactique.
+
+Le jeu n'est jamais sorti en français. C'est ce que nous avons voulu réparer.
 
 ## Avant / après
 
@@ -21,28 +34,91 @@
 | <img src="images/titre_avant.jpg" alt="Écran titre japonais" width="400"> | <img src="images/titre_apres.jpg" alt="Écran titre français" width="400"> |
 | <img src="images/combat_avant.jpg" alt="Combat en japonais" width="400"> | <img src="images/combat_apres.jpg" alt="Combat en français" width="400"> |
 
+Même le petit écran de la carte mémoire VMU a été redessiné :
+
 <p align="center">
-  <img src="images/vmu_avant_apres.jpg" alt="Écran du VMU, avant et après" width="600">
+  <img src="images/vmu_avant_apres.jpg" alt="Écran du VMU, avant et après" width="640">
 </p>
 
-## Le jeu en français
+## Visite guidée
+
+*Les images s'en tiennent au début du jeu pour éviter les spoilers. Le jeu, lui, est entièrement traduit.*
+
+### Des rencontres
+
+Chaque dialogue est traduit, et vos réponses aussi. Un choix, un silence ou une maladresse, et la conversation change.
+
+<p align="center">
+  <img src="images/dialogue.webp" alt="Erica se présente" width="560">
+</p>
 
 | | |
 |:---:|:---:|
-| <img src="images/erica_choix.jpg" alt="Choix de réponse" width="400"> | <img src="images/erica_dialogue.jpg" alt="Dialogue avec Erica" width="400"> |
-| <img src="images/ci_cabaret.jpg" alt="Dialogue au cabaret" width="400"> | <img src="images/erica_panneau.jpg" alt="Erica se tient la tête" width="400"> |
-| <img src="images/combat_infos.jpg" alt="Fiche de combat" width="400"> | <img src="images/cinematique.jpg" alt="Cinématique sous-titrée" width="400"> |
+| <img src="images/erica_choix.jpg" alt="Choix de réponse face à Erica" width="400"><br>*Trois réponses possibles, et le temps qui file.* | <img src="images/erica_chonmage.jpg" alt="Erica parle du chonmage" width="400"><br>*Erica a sa petite idée sur les Japonais.* |
+| <img src="images/erica_panneau.jpg" alt="Erica se tient la tête" width="400"><br>*Erica et les obstacles : une longue histoire.* | <img src="images/ci_cabaret.jpg" alt="Ci au cabaret" width="400"><br>*Ci, du cabaret, et sa gouaille.* |
 
-Les images s'en tiennent au début du jeu pour éviter les spoilers. Le jeu, lui, est entièrement traduit.
+### Des combats
+
+Menus, fiches, ordres et répliques : tout se lit en français, du choix de la tactique au cri de l'équipe.
+
+<p align="center">
+  <img src="images/tactique.webp" alt="Ogami choisit la tactique Feu" width="560">
+</p>
+
+| | |
+|:---:|:---:|
+| <img src="images/combat_infos.jpg" alt="Fiche de combat d'Ogami" width="400"><br>*La fiche d'un pilote et de son Kobu.* | <img src="images/combat_attaque.jpg" alt="Ogami encerclé" width="400"><br>*La barre d'action : Activer, Défense…* |
+
+### Des cinématiques
+
+Les voix restent en japonais, avec des sous-titres français incrustés dans l'image.
+
+<p align="center">
+  <img src="images/cinematique.webp" alt="Cinématique sous-titrée" width="560">
+</p>
+
+### Des écrans refaits
+
+Les titres d'épisodes sont redessinés, comme les écrans titres des trois disques.
+
+<p align="center">
+  <img src="images/episode.jpg" alt="Épisode 1 : Paris, Ville lumière" width="480">
+</p>
+
+| Disque 1 | Disque 2 | Disque 3 |
+|:---:|:---:|:---:|
+| <img src="images/titre_disque1.jpg" alt="Écran titre du disque 1" width="270"> | <img src="images/titre_disque2.jpg" alt="Écran titre du disque 2" width="270"> | <img src="images/titre_disque3.jpg" alt="Écran titre du disque 3" width="270"> |
+
+## Du japonais au français
+
+Traduire un personnage, ce n'est pas seulement traduire ses mots. Quelques exemples, tous tirés du début du jeu :
+
+| En japonais | Dans le jeu | Pourquoi |
+|---|---|---|
+| 巴里華撃団、参上！ | **« Brigade de Paris, en avant ! »** | Mot à mot : « La Brigade de Paris est là ! » Un cri d'équipe doit claquer. |
+| 大神さんって、おとなしそうな顔して、けっこう口説き屋さんですぅ。 | **« Avec vot' air sage, z'êtes un sacré séducteur, vous ! »** | En japonais, Ci étire ses fins de phrases. En français, on l'entend à sa gouaille. |
+| あの、あの！　日本の人って頭にチョンマゲというものがあるんじゃないんですか？ | **« Alors, voilà ! Les Japonais ont un chignon sur la tête, un chonmage, non ? »** | Le mot japonais reste, et la phrase l'explique au passage. |
+| チョンマゲには免許がいるんだ。俺はまだ持っていないからチョンマゲができないんだ。 | **« Pour le chonmage, il faut un permis. Je ne l'ai pas encore, donc pas de chignon. »** | La blague d'Ogami doit rester aussi sérieuse que dans l'original. |
+| イタタタタ……あ、頭うったぁ…… | **« Aïe, aïe, aïe… Ma pauvre tête… »** | Mot à mot : « Je me suis cogné la tête. » Ici, c'est la plainte qui compte. |
+
+Nos règles :
+
+- **À chacun sa voix.** Une nonne maladroite, une artiste de cabaret et un officier ne parlent pas pareil.
+- **Le Japon reste japonais.** Les plats, les jeux et les mots de culture gardent leur nom.
+- **Ça doit se lire vite.** Les répliques sont écrites pour la taille des bulles et le rythme des voix.
 
 ## Ce qui est traduit
 
-- Les trois disques, du début à la fin : environ 32 000 textes.
-- Les dialogues, les combats, les menus et les mini-jeux.
-- Les cinématiques, sous-titrées.
-- L'écran titre et les écrans du VMU.
-
-Les voix restent en japonais. Les chansons ne sont pas sous-titrées et une partie du générique reste en japonais.
+| | |
+|---|---|
+| **Dialogues** | ✅ Les trois disques, du début à la fin |
+| **Combats** | ✅ Menus, fiches, ordres et répliques |
+| **Menus et mini-jeux** | ✅ |
+| **Cinématiques** | ✅ Sous-titrées |
+| **Écrans titres, titres d'épisodes, VMU** | ✅ Redessinés |
+| **Voix** | En japonais, comme à l'origine |
+| **Chansons** | Pas de sous-titres |
+| **Générique** | Une partie reste en japonais |
 
 ## Le projet
 
@@ -51,6 +127,28 @@ Les voix restent en japonais. Les chansons ne sont pas sous-titrées et une part
 
 Traduction réalisée avec l'aide de l'IA, sous la direction humaine d'un japonophone.<br>
 *AI-assisted translation, human-directed by a Japanese speaker.*
+
+## L'installateur
+
+Il fabrique une copie française à partir de **vos propres disques japonais**, qui ne sont jamais modifiés.
+
+| | |
+|:---:|:---:|
+| <img src="images/inst_accueil.jpg" alt="Accueil de l'installateur" width="400"><br>*1. Choisissez vos disques.* | <img src="images/inst_disques.jpg" alt="Les trois disques reconnus" width="400"><br>*2. Les trois sont reconnus : installez.* |
+| <img src="images/inst_maj.jpg" alt="Une nouvelle version est disponible" width="400"><br>*3. Plus tard, il propose les nouvelles versions.* | <img src="images/inst_attention.jpg" alt="Avertissement avant une mise à jour" width="400"><br>*4. Il prévient avant toute mise à jour.* |
+
+Le téléchargement et le mode d'emploi complet arriveront ici à sa sortie.
+
+## Compatibilité
+
+| | |
+|---|---|
+| **Votre PC** | Windows 10 ou 11, 64 bits, environ 5 Go libres |
+| **Le jeu** | La version japonaise complète, trois disques |
+| **Formats acceptés** | `.gdi`, `.cue` ou `.chd` |
+| **Copies reconnues** | Redump et TOSEC, non modifiées |
+| **Formats refusés** | `.cdi` (copies modifiées). Une archive `.7z`, `.zip` ou `.rar` doit d'abord être décompressée. |
+| **La copie française** | Au format `.gdi`, à ouvrir dans votre émulateur |
 
 ## Sources
 
@@ -83,13 +181,9 @@ Thanks to them for their work.
 
 </details>
 
-## Installation
-
-Il faudra votre propre copie japonaise du jeu (trois disques). Le mode d'emploi arrivera avec l'installateur.
-
 ## Signaler une erreur
 
-Une faute, un texte coupé, un blocage ? Ouvrez un message dans l'onglet **Issues**, avec une capture d'écran et le numéro du disque.
+Une faute, un texte coupé, un blocage ? Ouvrez un message dans l'onglet [**Issues**](https://github.com/kitsugeteam/sakura-wars-3-fr/issues), avec une capture d'écran et le numéro du disque.
 
 ## Mentions
 
