@@ -42,7 +42,8 @@ Les voix restent en japonais. Les chansons ne sont pas sous-titrées et une part
 
 ## Le projet
 
-Traduit de zéro, directement du japonais. Projet indépendant des patchs anglais : aucun texte n'en est repris.
+**Tous les textes sont traduits depuis le japonais d'origine, jamais depuis une autre traduction.** Projet indépendant des patchs anglais : aucun texte n'en est repris.<br>
+*Every text is translated from the original Japanese, never from another translation. Independent from the English patches: no text is taken from them.*
 
 Traduction réalisée avec l'aide de l'IA, sous la direction humaine d'un japonophone.<br>
 *AI-assisted translation, human-directed by a Japanese speaker.*
