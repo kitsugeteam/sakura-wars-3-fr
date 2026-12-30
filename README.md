@@ -151,6 +151,8 @@ Il fabrique une copie française à partir de **vos propres disques japonais**, 
 2. Cliquez sur **Installer** : la copie française est fabriquée à côté.
 3. Ouvrez le `.gdi` du dossier **Disque 1** avec votre émulateur.
 
+<sub>Windows peut afficher « Éditeur inconnu » : l'installateur n'est pas signé, car un certificat est payant. S'il vient bien de cette page, cliquez sur « Informations complémentaires », puis « Exécuter quand même ».</sub>
+
 Relancez l'installateur de temps en temps : il propose les nouvelles versions de la traduction et se met aussi à jour lui-même (à partir de l'installateur 1.1). Gardez vos disques japonais : la mise à jour repart d'eux.
 
 > **Avant une mise à jour, sauvegardez dans le jeu (VMU).** Les save states d'une ancienne version ne fonctionnent plus après.
