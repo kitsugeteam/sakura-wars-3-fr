@@ -13,11 +13,18 @@
 </p>
 
 <p align="center">
-  <a href="#avant--après">Avant / après</a> · <a href="#visite-guidée">Visite guidée</a> · <a href="#du-japonais-au-français">Exemples</a> · <a href="#linstallateur">Installateur</a> · <a href="#compatibilité">Compatibilité</a> · <a href="#sources">Sources</a><br>
+  <a href="#le-trailer">Trailer</a> · <a href="#avant--après">Avant / après</a> · <a href="#visite-guidée">Visite guidée</a> · <a href="#du-japonais-au-français">Exemples</a> · <a href="#linstallateur">Installateur</a> · <a href="#compatibilité">Compatibilité</a> · <a href="#sources">Sources</a><br>
   <a href="https://github.com/kitsugeteam">Kitsuge Team</a> · <a href="https://www.youtube.com/@KitsugeTeam">YouTube</a> · <a href="https://x.com/KitsugeTeam">Twitter / X</a>
 </p>
 
 > **[Télécharger l'installateur](https://github.com/kitsugeteam/sakura-wars-3-fr/releases/latest)** (Windows 10 ou 11, 64 bits)
+
+## Le trailer
+
+<p align="center">
+  <a href="https://youtu.be/6De8tohUkGI"><img src="images/trailer.jpg" alt="Voir le trailer de Sakura Wars 3 en français sur YouTube" width="720"></a><br>
+  <a href="https://youtu.be/6De8tohUkGI"><b>Voir le trailer sur YouTube</b></a> (1 min 19, sans spoiler)
+</p>
 
 ## Le jeu
 
