@@ -151,8 +151,6 @@ Il fabrique une copie française à partir de **vos propres disques japonais**, 
 2. Cliquez sur **Installer** : la copie française est fabriquée à côté.
 3. Ouvrez le `.gdi` du dossier **Disque 1** avec votre émulateur.
 
-**Windows affiche « Windows a protégé votre ordinateur » ou « Éditeur inconnu » ?** C'est normal : l'installateur n'est pas signé, car un certificat est payant. Vérifiez que vous l'avez bien téléchargé [sur cette page](https://github.com/kitsugeteam/sakura-wars-3-fr/releases/latest), puis cliquez sur « Informations complémentaires » et « Exécuter quand même ». Son empreinte est dans les notes de version. Dans le doute, ne le lancez pas.
-
 Relancez l'installateur de temps en temps : il propose les nouvelles versions de la traduction et se met aussi à jour lui-même (à partir de l'installateur 1.1). Gardez vos disques japonais : la mise à jour repart d'eux.
 
 > **Avant une mise à jour, sauvegardez dans le jeu (VMU).** Les save states d'une ancienne version ne fonctionnent plus après.
