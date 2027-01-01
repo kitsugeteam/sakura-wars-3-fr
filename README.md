@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="#le-trailer">Trailer</a> · <a href="#avant--après">Avant / après</a> · <a href="#visite-guidée">Visite guidée</a> · <a href="#du-japonais-au-français">Exemples</a> · <a href="#linstallateur">Installateur</a> · <a href="#compatibilité">Compatibilité</a> · <a href="#sources">Sources</a><br>
-  <a href="https://github.com/kitsugeteam">Kitsuge Team</a> · <a href="https://www.youtube.com/@KitsugeTeam">YouTube</a> · <a href="https://x.com/KitsugeTeam">Twitter / X</a>
+  <a href="https://github.com/kitsugeteam">Kitsuge Team</a> · <a href="https://www.youtube.com/@KitsugeTeam">YouTube</a>
 </p>
 
 > **[Télécharger l'installateur](https://github.com/kitsugeteam/sakura-wars-3-fr/releases/latest)** (Windows 10 ou 11, 64 bits)
